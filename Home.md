@@ -1,4 +1,4 @@
-### The goal of the app is to provide the following key functions:
+The goal of the app is to provide the following key functions:
 - Signing up to volunteer/get involved
 - Applying to grants and awards
 - Profile customisation
